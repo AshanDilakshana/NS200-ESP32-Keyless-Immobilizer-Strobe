@@ -12,5 +12,5 @@ build/
 
 # VS Code
 *.code-workspace
-config.bat
 node_modules
+config.bat
